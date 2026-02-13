@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Hassaan Malick</h1>
+<h1 align="center">Hi 👋, I'm Hassaan Khokhar</h1>
 <h2 align="center">A passionate Fullstack JavaScript developer from Lahore.</h2>
 
 
